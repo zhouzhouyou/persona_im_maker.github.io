@@ -2,8 +2,8 @@
 
 Static production distribution for https://zhouzhouyou.github.io/persona_im_maker.github.io/
 
-Source: [persona_im_maker](https://github.com/zhouzhouyou/persona_im_maker), commit `760a66b067a5ab09d5d2612f44979529fb202f98`.
-Built on January 1, 2027 (Asia/Shanghai) using `:composeApp:composeCompatibilityBrowserDistribution`.
+Source: [persona_im_maker](https://github.com/zhouzhouyou/persona_im_maker), commit `e4584cbc3b8fee80a887df4f367c46163c03a41d`.
+Built on January 2, 2027 (Asia/Shanghai) using `:composeApp:composeCompatibilityBrowserDistribution`.
 
 The loader prefers Wasm and falls back to JavaScript when the required Wasm
 features are unavailable. Both bundles and their generated resources are included.
