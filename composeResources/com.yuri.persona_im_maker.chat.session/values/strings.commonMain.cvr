@@ -17,12 +17,14 @@ string|btn_new|TmV3
 string|btn_remove_favorite_sender|UmVtb3ZlIEZhdm9yaXRlIFNlbmRlcg==
 string|btn_save_entry|U2F2ZQ==
 string|btn_save|U2F2ZQ==
+string|capture_timeout|Q291bGQgbm90IGNhcHR1cmUgYSBmcmFtZS4gS2VlcCB0aGUgcGFnZSB2aXNpYmxlIGFuZCB0cnkgYWdhaW4u
 string|chat_search|U2VhcmNoIGNoYXRz
 string|chat_session_editor|Q2hhdCBTZXNzaW9uIEVkaXRvcg==
 string|chat_session_name|U2Vzc2lvbiBOYW1l
 string|chat_step|UGxheSBjaGF0
 string|choose_image|Q2hvb3NlIGltYWdl
 string|clear_confirm|Q2xlYXIgYWxsIG1lc3NhZ2VzIGFuZCB1cGRhdGUgdGhlIGxvY2FsIGRyYWZ0Pw==
+string|clear_sample_feed|Q2xlYXIgc2FtcGxlIGxpc3Q=
 string|clear_search|Q2xlYXIgc2VhcmNo
 string|close_search|Q2xvc2Ugc2VhcmNo
 string|dialog_title_edit_entry|RWRpdCBDb252ZXJzYXRpb24=
@@ -82,6 +84,7 @@ string|feed_summary|UHJldmlldyAoZGVmYXVsdHMgdG8gbGFzdCBtZXNzYWdlKQ==
 string|file_import_failed|Q291bGQgbm90IGltcG9ydCBzZXNzaW9uOiAlMSRz
 string|from_here|U3RhcnQgaGVyZQ==
 string|hint_message_content|RW50ZXIgbWVzc2FnZSBjb250ZW50LCBtYXggMTQwIGNoYXJz
+string|hold_reply|TGVhdmUgb24gaG9sZCBhbmQgcmV0dXJuIHRvIGxpc3Q=
 string|home_back|SG9tZQ==
 string|home_feed|Q2hhdCBsaXN0
 string|home_messages|JTEkZCBtZXNzYWdlcw==
@@ -129,6 +132,7 @@ string|playback_auto|UGxheSB3aXRoIGF1dG9tYXRpYyBsYXlvdXQ=
 string|playback_controls|VG9nZ2xlIHBsYXliYWNrIGNvbnRyb2xz
 string|playback_full_screen|UGxheSBpbiBmdWxsIHNjcmVlbg==
 string|playback_options|UGxheWJhY2sgb3B0aW9ucw==
+string|recording_progress|UmVjb3JkZWQgJTEkZCAvICUyJGQgc2VnbWVudHM=
 string|redo_messages|UmVkbyBtZXNzYWdlIGVkaXQ=
 string|render_limit|VG9vIGxvbmcgdG8gZXhwb3J0LiBTcGxpdCB0aGUgY29udmVyc2F0aW9uIGFuZCB0cnkgYWdhaW4u
 string|render_video|UmVuZGVyIHZpZGVv
